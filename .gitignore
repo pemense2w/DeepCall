@@ -1,0 +1,37 @@
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+.vs/
+*.code-workspace
+*.VC.db
+*.VC.opendb
+*.sln
+*.suo
+*.user
+*.userprefs
+*.xcworkspace
+*.xcodeproj
+
+# Unreal build outputs and caches
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Unreal generated IDE files
+*.opensdf
+*.sdf
+*.sln.DotSettings.user
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+*.swp
+
+# Python cache
+__pycache__/
+*.pyc
